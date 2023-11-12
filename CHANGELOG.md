@@ -5,3 +5,4 @@
 - 2023-11-11: fix mint logic edge case
 - 2023-11-11: improve error handling in deploy script
 - 2023-11-11: add batch mint support
+- 2023-11-12: add events for tracking
