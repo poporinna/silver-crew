@@ -8,3 +8,4 @@
 - 2023-11-12: add events for tracking
 - 2023-11-12: optimize tokenURI loop
 - 2023-11-24: fix mint logic edge case
+- 2023-11-24: configure hardhat network
