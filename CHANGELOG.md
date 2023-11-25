@@ -12,3 +12,4 @@
 - 2023-11-24: update README with setup instructions
 - 2023-11-25: update contract compiler
 - 2023-11-25: add events for tracking
+- 2023-11-25: style landing page
