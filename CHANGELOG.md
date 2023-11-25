@@ -10,3 +10,4 @@
 - 2023-11-24: fix mint logic edge case
 - 2023-11-24: configure hardhat network
 - 2023-11-24: update README with setup instructions
+- 2023-11-25: update contract compiler
