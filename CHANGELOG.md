@@ -13,3 +13,4 @@
 - 2023-11-25: update contract compiler
 - 2023-11-25: add events for tracking
 - 2023-11-25: style landing page
+- 2023-12-01: add initial project scaffold
