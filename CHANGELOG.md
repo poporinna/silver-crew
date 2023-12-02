@@ -16,3 +16,4 @@
 - 2023-12-01: add initial project scaffold
 - 2023-12-02: optimize tokenURI loop
 - 2023-12-02: update contract compiler
+- 2023-12-02: bump dependency versions
