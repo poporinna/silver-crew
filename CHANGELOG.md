@@ -17,3 +17,4 @@
 - 2023-12-02: optimize tokenURI loop
 - 2023-12-02: update contract compiler
 - 2023-12-02: bump dependency versions
+- 2023-12-05: add events for tracking
