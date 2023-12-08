@@ -19,3 +19,4 @@
 - 2023-12-02: bump dependency versions
 - 2023-12-05: add events for tracking
 - 2023-12-06: add pinata upload helper
+- 2023-12-08: tweak gas limits in config
