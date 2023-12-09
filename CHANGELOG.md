@@ -22,3 +22,4 @@
 - 2023-12-08: tweak gas limits in config
 - 2023-12-09: optimize tokenURI loop
 - 2023-12-09: update license headers
+- 2023-12-09: add whitelist merkle verification
