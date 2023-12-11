@@ -23,3 +23,4 @@
 - 2023-12-09: optimize tokenURI loop
 - 2023-12-09: update license headers
 - 2023-12-09: add whitelist merkle verification
+- 2023-12-11: add tests for the allowlist
