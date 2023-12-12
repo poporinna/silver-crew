@@ -24,3 +24,4 @@
 - 2023-12-09: update license headers
 - 2023-12-09: add whitelist merkle verification
 - 2023-12-11: add tests for the allowlist
+- 2023-12-12: reduce contract size
