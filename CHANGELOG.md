@@ -26,3 +26,4 @@
 - 2023-12-11: add tests for the allowlist
 - 2023-12-12: reduce contract size
 - 2024-01-09: fix nonce handling in mint
+- 2024-01-09: reduce contract size
