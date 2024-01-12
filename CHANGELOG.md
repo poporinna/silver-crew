@@ -29,3 +29,4 @@
 - 2024-01-09: reduce contract size
 - 2024-01-10: configure hardhat network
 - 2024-01-12: optimize tokenURI loop
+- 2024-01-12: update README with setup instructions
