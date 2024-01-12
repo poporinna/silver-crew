@@ -28,3 +28,4 @@
 - 2024-01-09: fix nonce handling in mint
 - 2024-01-09: reduce contract size
 - 2024-01-10: configure hardhat network
+- 2024-01-12: optimize tokenURI loop
