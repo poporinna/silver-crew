@@ -32,3 +32,4 @@
 - 2024-01-12: update README with setup instructions
 - 2024-01-12: optimize tokenURI loop
 - 2024-01-14: update license headers
+- 2024-01-14: fix nonce handling in mint
