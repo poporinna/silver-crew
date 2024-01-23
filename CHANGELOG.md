@@ -36,3 +36,4 @@
 - 2024-01-17: optimize tokenURI loop
 - 2024-01-17: add opensea metadata fields
 - 2024-01-18: update license headers
+- 2024-01-23: add metadata generation script
