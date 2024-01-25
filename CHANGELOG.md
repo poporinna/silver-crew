@@ -38,3 +38,4 @@
 - 2024-01-18: update license headers
 - 2024-01-23: add metadata generation script
 - 2024-01-25: configure hardhat network
+- 2024-01-25: reduce contract size
