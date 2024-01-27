@@ -40,3 +40,4 @@
 - 2024-01-25: configure hardhat network
 - 2024-01-25: reduce contract size
 - 2024-01-27: add frontend skeleton
+- 2024-01-27: add collection config
