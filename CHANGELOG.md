@@ -41,3 +41,4 @@
 - 2024-01-25: reduce contract size
 - 2024-01-27: add frontend skeleton
 - 2024-01-27: add collection config
+- 2024-01-27: style landing page
