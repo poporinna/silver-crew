@@ -42,3 +42,4 @@
 - 2024-01-27: add frontend skeleton
 - 2024-01-27: add collection config
 - 2024-01-27: style landing page
+- 2024-02-07: update contract compiler
