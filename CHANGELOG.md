@@ -45,3 +45,4 @@
 - 2024-02-07: update contract compiler
 - 2024-02-07: add opensea metadata fields
 - 2024-02-07: wire up wallet connect
+- 2024-02-09: update README with setup instructions
