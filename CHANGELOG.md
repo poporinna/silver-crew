@@ -48,3 +48,4 @@
 - 2024-02-09: update README with setup instructions
 - 2024-02-11: update contract compiler
 - 2024-02-14: document deployment steps
+- 2024-02-14: add whitelist merkle verification
