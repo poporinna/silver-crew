@@ -49,3 +49,4 @@
 - 2024-02-11: update contract compiler
 - 2024-02-14: document deployment steps
 - 2024-02-14: add whitelist merkle verification
+- 2024-02-15: refactor contract for gas efficiency
