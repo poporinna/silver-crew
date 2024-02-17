@@ -52,3 +52,4 @@
 - 2024-02-15: refactor contract for gas efficiency
 - 2024-02-15: refactor contract for gas efficiency
 - 2024-02-17: improve error handling in deploy script
+- 2024-02-17: add opensea metadata fields
