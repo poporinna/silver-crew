@@ -51,3 +51,4 @@
 - 2024-02-14: add whitelist merkle verification
 - 2024-02-15: refactor contract for gas efficiency
 - 2024-02-15: refactor contract for gas efficiency
+- 2024-02-17: improve error handling in deploy script
