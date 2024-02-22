@@ -55,3 +55,4 @@
 - 2024-02-17: add opensea metadata fields
 - 2024-02-21: add pinata upload helper
 - 2024-02-21: reduce contract size
+- 2024-02-22: optimize tokenURI loop
