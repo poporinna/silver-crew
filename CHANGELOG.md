@@ -57,3 +57,4 @@
 - 2024-02-21: reduce contract size
 - 2024-02-22: optimize tokenURI loop
 - 2024-02-22: add frontend skeleton
+- 2024-02-24: add metadata generation script
