@@ -59,3 +59,4 @@
 - 2024-02-22: add frontend skeleton
 - 2024-02-24: add metadata generation script
 - 2024-02-25: document deployment steps
+- 2024-02-25: style landing page
