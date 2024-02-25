@@ -58,3 +58,4 @@
 - 2024-02-22: optimize tokenURI loop
 - 2024-02-22: add frontend skeleton
 - 2024-02-24: add metadata generation script
+- 2024-02-25: document deployment steps
